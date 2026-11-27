@@ -1,0 +1,249 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #17302a;
+    color: beige;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+a {
+    color: #fffcfc;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: beige;
+}
+
+p {
+    max-width: 65ch;
+    margin: 0;
+    font-size: 18px;
+    color: #55605b;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 16px 48px;
+    padding: 16px 24px;
+    background: linear-gradient(90deg, #17302a, #14332c);
+    border-bottom: 1px solid rgba(245, 245, 211, 0.4);
+    font-size: 15px;
+}
+
+.nav-l {
+    font-size: 25px;
+    color: beige;
+}
+
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 80px 8% 110px;
+    background: #1e463c;
+    overflow: hidden;
+}
+
+#header {
+    max-width: 590px;
+    margin: 0 0 16px;
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+    color: #f5f5d3;
+}
+
+.h-text {
+    max-width: 550px;
+    margin-bottom: 32px;
+    font-size: clamp(20px, 2.5vw, 30px);
+    font-weight: 300;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+    color: #dad8d8;
+}
+
+#profile {
+    flex-shrink: 0;
+    width: 250px;
+    max-width: 100%;
+    height: 350px;
+    border: 2px solid #102923;
+    border-radius: 20%;
+    object-fit: cover;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.btn {
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.btn:focus-visible {
+    outline: 2px solid beige;
+    outline-offset: 3px;
+}
+
+.btn-blue {
+    background: #17302a;
+    color: #fff;
+}
+
+.btn-white {
+    background: #fff;
+    color: #333;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 110px 8%;
+}
+
+#about,
+#skills {
+    background: #f8f9fa;
+}
+
+#projects,
+#contact {
+    background: #fdfffe;
+}
+
+.s-head {
+    margin: 0;
+    padding-left: 12px;
+    border-left: 4px solid #1e463c;
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #1b2420;
+}
+
+.s-text {
+    font-size: 20px;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.skill-list li {
+    padding: 10px 20px;
+    background: #fff;
+    border: 1px solid #dfe3e1;
+    border-radius: 999px;
+    font-size: 18px;
+    color: #1b2420;
+}
+
+.project-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    width: 100%;
+}
+
+.project {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 24px;
+    background: #fff;
+    border: 1px solid #dfe3e1;
+    border-radius: 8px;
+}
+
+.project h3 {
+    margin: 0;
+    font-size: 24px;
+    color: #1b2420;
+}
+
+.project p {
+    margin-bottom: 8px;
+}
+
+#footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 40px auto 0;
+    padding: 0 24px;
+    border-top: 1px solid darkgray;
+    border-bottom: 1px solid darkgray;
+}
+
+#footer h3 {
+    margin: 24px 0 12px;
+}
+
+.footer-text {
+    margin-bottom: 8px;
+    font-size: 18px;
+    color: darkgray;
+}
+
+#footer svg {
+    margin-top: 24px;
+}
+
+.footer-copy {
+    max-width: none;
+    padding: 24px;
+    text-align: center;
+    color: darkgray;
+}
+
+@media (max-width: 800px) {
+    #hero {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        padding-top: 48px;
+    }
+
+    #profile {
+        width: 200px;
+        height: 280px;
+    }
+}
